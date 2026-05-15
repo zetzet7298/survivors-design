@@ -1,0 +1,2 @@
+gap_id,screen_key,gap,action,status
+SG-CL-000,none,client-only scope excludes backend/GM by design,continue prefab semantic deep decode,closed

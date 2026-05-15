@@ -1,0 +1,8 @@
+module,config_source,status
+auth,baozou_web_zs/auth/auth_sdk/*,observed
+login,baozou_web_zs/login/*,observed
+order_payment,baozou_web_zs/bi/*,observed
+battle_level,home/mmog/battle_server_999/runenv/battle_svr/cfg/battle_data/LevelCollider/*,observed
+rank,home/mmog/center_server_900/runenv/rank_svr/*|sql/global_rank_data*.sql,observed
+buff_skill,not_found_by_name_scan,open_gap
+task_shop,not_found_by_name_scan,open_gap

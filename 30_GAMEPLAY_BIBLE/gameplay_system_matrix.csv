@@ -1,0 +1,6 @@
+system,evidence_path,coverage_status
+login,baozou_web_zs/login/login.php,observed
+auth,baozou_web_zs/auth/auth_sdk/auth.php,observed
+order_payment,baozou_web_zs/bi/create_order.php|baozou_web_zs/bi/charge.php,observed
+battle_level,home/mmog/battle_server_999/runenv/battle_svr/cfg/battle_data/LevelCollider,observed
+rank_task_shop,unknown,gap

@@ -1,0 +1,2 @@
+obstacle_id,source_path,status
+unknown,LevelCollider XML may imply boundary obstacles,inferred_gap

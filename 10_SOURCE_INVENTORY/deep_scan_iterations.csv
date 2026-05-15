@@ -1,0 +1,4 @@
+phase,loop_no,new_items,open_gaps,closed_gaps,notes
+phase1,1,695,3,0,discover totals: web php 603 + web html 77 + mmog xml 6112 + sql 31 via pattern scans
+phase1,2,0,3,0,re-scan totals unchanged across all tracked patterns
+phase1,3,0,3,0,paginated exhaustive indexing completed for php/html; no delta vs loop2

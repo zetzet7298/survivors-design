@@ -1,0 +1,6 @@
+evidence_id,type,path,collector
+E-001,file,baozou_web_zs/auth/auth_sdk/auth.php,srcwalk
+E-002,file,baozou_web_zs/login/login.php,srcwalk
+E-003,file,baozou_web_zs/bi/create_order.php,srcwalk
+E-004,file,baozou_web_zs/bi/charge.php,srcwalk
+E-005,file,home/mmog/battle_server_999/runenv/battle_svr/cfg/battle_data/LevelCollider/Level_10000101.xml,srcwalk

@@ -1,0 +1,11 @@
+artifact_group,path,evidence
+web_php_surfaces,docs_clone/10_SOURCE_INVENTORY/web_php_surface_index.csv,603/603 indexed (offset 0/200/400/600)
+web_html_surfaces,docs_clone/10_SOURCE_INVENTORY/web_html_surface_index.csv,77/77 indexed (offset 0/20/40/60)
+web_auth,51boshao_jianghu-ink-hero-voucher-iap-level-500/dir-2/data/baozou_web_zs/auth/auth_sdk/auth.php,srcwalk full read
+web_login_token,51boshao_jianghu-ink-hero-voucher-iap-level-500/dir-2/data/baozou_web_zs/login/login.php,srcwalk full read
+web_login_aes,51boshao_jianghu-ink-hero-voucher-iap-level-500/dir-2/data/baozou_web_zs/login/index.php,srcwalk full read
+web_notice,51boshao_jianghu-ink-hero-voucher-iap-level-500/dir-2/data/baozou_web_zs/notice/get_notice.php,srcwalk full read
+web_order,51boshao_jianghu-ink-hero-voucher-iap-level-500/dir-2/data/baozou_web_zs/bi/create_order.php,srcwalk full read
+web_charge,51boshao_jianghu-ink-hero-voucher-iap-level-500/dir-2/data/baozou_web_zs/bi/charge.php,srcwalk full read
+gm_ui,51boshao_jianghu-ink-hero-voucher-iap-level-500/dir-2/data/baozou_web_zs/gm/index.php|gm/index2.php|gm/gm.php|gm/pay/index.php|gm/cdk/index.php,srcwalk full read
+battle_level_sample,51boshao_jianghu-ink-hero-voucher-iap-level-500/dir-2/data/home/mmog/battle_server_999/runenv/battle_svr/cfg/battle_data/LevelCollider/Level_10000101.xml,srcwalk full read

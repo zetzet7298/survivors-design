@@ -1,0 +1,6 @@
+metric,value,target,status
+artifact_coverage,apk ui assets 1452 indexed + client-only cards generated,client playgame focus,pass
+screen_coverage,1152/1152 client-only screens documented,100% in client-only scope,pass
+backend_scope_in_screen_cards,excluded,0 backend/GM entries,pass
+screen_open_parity,0,0,pass
+remaining_gap,semantic deep decode for interactions,ongoing,partial

@@ -1,0 +1,3 @@
+metric,value,notes
+level_file_count,444,đếm từ thư mục LevelCollider với mẫu tên Level_*.xml
+max_observed_complexity,Level_10000101.xml,mẫu có collider đầy đủ nhiều đỉnh

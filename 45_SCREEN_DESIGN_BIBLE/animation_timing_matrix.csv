@@ -1,0 +1,11 @@
+screen_key,transition_ms,easing,trigger,status
+gm_home,180,ease-in-out,on_tab_click,observed
+gm_player_panel,150,ease-out,on_tab_switch,observed
+gm_auth_panel,150,ease-out,on_action_submit,observed
+gm_pay_panel,160,ease-out,on_submit,observed
+gm_cdk_panel,150,ease-out,on_submit,observed
+login_aes_gateway,0,none,on_http_request,api_surface
+login_token_api,0,none,on_http_request,api_surface
+notice_feed_api,0,none,on_http_request,api_surface
+order_create_api,0,none,on_http_request,api_surface
+charge_confirm_api,0,none,on_http_request,api_surface

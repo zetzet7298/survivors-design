@@ -1,0 +1,5 @@
+module,file,api_role,core_fields
+auth,auth/auth_sdk/auth.php,auth_entry,"device_id,channel_type,statistics_name"
+login,login/login.php,token_login,"token,uin"
+order,bi/create_order.php,order_create,"uin,roleid,goodid,worldid,OrderID"
+payment,bi/charge.php,charge_confirm,"cp_order_id,sdk_order_id,charge_amount"

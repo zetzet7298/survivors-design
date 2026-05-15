@@ -1,0 +1,8 @@
+component,source,status
+tabs,gm/index.php + gm/index2.php,mapped
+iframe,gm/index.php,mapped
+form_input,gm/*.php + gm/pay/index.php + gm/cdk/index.php,mapped
+selectpicker,gm/index2.php + gm/gm.php,mapped
+action_button,gm/*.php,mapped
+json_response_surface,login/login.php + notice/get_notice.php + bi/*.php,mapped
+api_callback,questionnaire/questionnaire_callback.php + feedback/feedback.php,mapped

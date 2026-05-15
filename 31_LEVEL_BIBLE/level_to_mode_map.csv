@@ -1,0 +1,3 @@
+level_id,mode_key,confidence,notes
+10000101,battle_runtime,high,observed in LevelCollider
+1001,battle_runtime,high,observed in LevelCollider

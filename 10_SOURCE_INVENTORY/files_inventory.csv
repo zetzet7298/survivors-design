@@ -1,0 +1,10 @@
+scope,path,type,notes
+source_root,51boshao_jianghu-ink-hero-voucher-iap-level-500/dir-2/data,directory,primary data root
+apk_root,51boshao_jianghu-ink-hero-voucher-iap-level-500/dir/安卓_Signed.apk,apk,contains game client assetbundles
+web_root,51boshao_jianghu-ink-hero-voucher-iap-level-500/dir-2/data/baozou_web_zs,directory,web runtime/auth/payment/ops surfaces
+battle_cfg,51boshao_jianghu-ink-hero-voucher-iap-level-500/dir-2/data/home/mmog/battle_server_999/runenv/battle_svr/cfg,battle config + level collider
+sql_root,51boshao_jianghu-ink-hero-voucher-iap-level-500/dir-2/data/sql,database dumps
+web_php_surface_index,docs_clone/10_SOURCE_INVENTORY/web_php_surface_index.csv,csv,603 php surfaces indexed via srcwalk pagination
+web_html_surface_index,docs_clone/10_SOURCE_INVENTORY/web_html_surface_index.csv,csv,77 html surfaces indexed via srcwalk pagination
+apk_ui_asset_inventory,docs_clone/10_SOURCE_INVENTORY/apk_ui_asset_inventory.csv,csv,1452 ui-related ab assets indexed from apk listing
+deep_scan_totals,docs_clone/10_SOURCE_INVENTORY/deep_scan_totals.csv,csv,two-loop totals stability proof

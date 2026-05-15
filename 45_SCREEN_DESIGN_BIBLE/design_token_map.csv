@@ -1,0 +1,6 @@
+token_group,value_source,status
+css_main,gm/static/css/main.css,mapped
+css_mainnew,gm/static/css/mainnew.css,mapped
+css_animations,gm/static/css/animations.css,mapped
+layui_css,gm/layui/css/layui.css,mapped
+pay_style_css,gm/pay/css/style.css,mapped

@@ -1,0 +1,5 @@
+mode_key,config_path,crossref_status
+battle_runtime,home/mmog/battle_server_999/runenv/battle_svr/cfg/battle_data/LevelCollider,mapped
+shop_payment,baozou_web_zs/bi,mapped
+rank,home/mmog/center_server_900/runenv/rank_svr|sql/global_rank_data*.sql,mapped_partial
+task,unknown,open_gap
